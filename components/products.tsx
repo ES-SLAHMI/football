@@ -38,7 +38,7 @@ const products = [
     id: 4,
     name: "Morocco Team Training Shorts",
     category: "Players",
-    price: 349,
+    price: 300,
     image: "/morocco-team-training-shorts-red-white.jpg",
     description: "Lightweight training shorts with Morocco emblem and ventilation panels",
   },
